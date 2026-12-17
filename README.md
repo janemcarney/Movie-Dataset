@@ -146,7 +146,7 @@ Merge the IMDb results into the database:
 python merge_imdb_datasets_results.py --input imdb_datasets_results.csv --db movies.db
 ```
 
-### 7. Export the Final Dataset
+### 7. Export the Movie Database
 
 After all data sources have been merged, regenerate the final CSV:
 
