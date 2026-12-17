@@ -4,6 +4,8 @@ This repository contains the code used to create a comprehensive movie dataset b
 
 The scripts in this repository initialize a movie database, import movie metadata from TMDB, enrich missing information using additional sources, merge the collected results, and export the final dataset as a CSV.
 
+Because the dataset is constructed using live external data sources, the number of movies and their associated metadata may change over time. Regenerating the dataset may produce results that differ from the original dataset.
+
 ## Setup
 
 Clone the repository:
