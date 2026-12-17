@@ -112,6 +112,8 @@ If an existing rt_results.csv file is present, the scraper will skip previously 
 Generating the full dataset may take several days or longer, depending on the number of movies and the availability of external data sources. It is recommended to test the entire pipeline on a smaller subset of 100 movies before generating the full dataset.
 ### 4. Collect Wikidata Information
 
+Before running the Wikidata scraper, open `wikidata_scrape.py` and replace `youremail@example.com` in the `USER_AGENT` variable with a valid contact email address. Wikidata may reject requests that do not provide valid contact information.
+
 Use Wikidata to fill in additional missing movie information:
 
 ```bash
