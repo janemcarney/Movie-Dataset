@@ -9,7 +9,7 @@ The scripts in this repository initialize a movie database, import movie metadat
 Clone the repository:
 
 ```bash
-git clone <NEW_REPOSITORY_URL>
+git clone https://github.com/janemcarney/Movie-Dataset.git
 cd Movie-Dataset
 ```
 
