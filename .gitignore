@@ -8,3 +8,6 @@ __pycache__/
 .rt_cache/
 *.tsv.gz
 tmdb_million.csv
+test_movies.db
+venv/
+.DS_Store
