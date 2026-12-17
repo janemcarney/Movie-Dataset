@@ -1,13 +1,33 @@
-movies.db
-movies_backup.db
-.env
-.venv/
+
+# Python
 __pycache__/
 *.pyc
-.rt_cache/
-.rt_cache/
-*.tsv.gz
-tmdb_million.csv
-test_movies.db
 venv/
+.venv/
+
+# macOS
 .DS_Store
+
+# API credentials
+.env
+
+# Databases
+*.db
+
+# Cached data and logs
+.rt_cache/
+tmdb_exports/
+*.log
+scrape_log.txt
+
+# Downloaded datasets
+*.tsv.gz
+
+# Generated CSV files
+movies.csv
+movies_for_rt.csv
+movies_updated.csv
+tmdb_million.csv
+rt_results.csv
+wikidata_results.csv
+imdb_datasets_results.csv
