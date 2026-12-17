@@ -12,7 +12,7 @@ from tmdb_api import get_full_movie_data
 
 
 # Start small. Change this to None only after testing.
-MAX_NEW_MOVIES = 10000
+MAX_NEW_MOVIES = None
 
 # Be respectful to the API.
 REQUEST_DELAY_SECONDS = 0.3
