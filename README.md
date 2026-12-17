@@ -120,6 +120,8 @@ Use Wikidata to fill in additional missing movie information:
 python wikidata_scrape.py --db movies.db --output wikidata_results.csv
 ```
 
+If requests fail with a 403 error due to invalid contact information, correct the email address and rename or remove the existing `wikidata_results.csv` before retrying. The scraper skips previously processed records, including failed requests.
+
 The Wikidata enrichment process is generally faster than the Rotten Tomatoes scrape.
 
 Merge the Wikidata results into the database:
