@@ -8,6 +8,8 @@ Because the dataset is constructed using live external data sources, the number 
 
 ## Setup
 
+Python 3.13 is recommended for running the scripts in this repository.
+
 Clone the repository:
 
 ```bash
@@ -65,6 +67,8 @@ python test_database.py
 
 The test should confirm that the sample *Barbie* movie row appears and is working properly.
 
+This optional test creates a separate `test_movies.db` database and does not modify the main movie database (`movies.db`).
+
 ### 2. Import Movies from TMDB
 
 Import movie information from TMDB:
@@ -104,6 +108,8 @@ Merge the Rotten Tomatoes results into the movie database:
 python merge_rt_results.py --input rt_results.csv --db movies.db
 ```
 If an existing rt_results.csv file is present, the scraper will skip previously processed movies. To collect entirely new results, move or rename the existing output file before running the script. The same applies to Wikidata results.
+
+Generating the full dataset may take several days or longer, depending on the number of movies and the availability of external data sources. It is recommended to test the entire pipeline on a smaller subset of 100 movies before generating the full dataset.
 ### 4. Collect Wikidata Information
 
 Use Wikidata to fill in additional missing movie information:
@@ -166,6 +172,8 @@ Run:
 python merge_rt_movies.py
 ```
 This script generates movies_updated.csv, which contains the dataset after the final Rotten Tomatoes merge.
+
+This script generates `movies_updated.csv`, which is the final combined dataset. All intermediate CSV files and databases are generated locally and excluded from version control.
 ## Data Sources
 
 The dataset is constructed using information from:
@@ -197,3 +205,5 @@ Each source contributes different metadata fields and is used to supplement miss
 Intermediate files such as the IMDb datasets and scraping outputs can be large and should not be committed to the repository.
 
 The runtime of the full dataset-generation process depends on the number of movies being processed and the availability of the external data sources. In particular, the Rotten Tomatoes scraping step may take many hours to complete.
+
+To regenerate the dataset from scratch, start with a fresh clone of the repository. If using an existing project directory, back up any existing databases, CSV files, and scraping caches before removing them and restarting the pipeline.
