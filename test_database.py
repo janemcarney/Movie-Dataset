@@ -1,6 +1,6 @@
 from movie_database import MovieDatabase
 
-db = MovieDatabase()
+db = MovieDatabase("test_movies.db")
 db.create_table()
 
 movie = {
