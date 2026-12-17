@@ -85,6 +85,7 @@ python export_movies.py
 
 This creates `movies.csv`. Running this command again will regenerate and overwrite the existing CSV.
 
+By default, the script imports all eligible movies from the latest TMDB movie ID export. For testing purposes, users can set MAX_NEW_MOVIES to a smaller number, such as 100.
 ### 3. Collect Rotten Tomatoes Data
 
 Run the Rotten Tomatoes scraper:
@@ -100,7 +101,7 @@ Merge the Rotten Tomatoes results into the movie database:
 ```bash
 python merge_rt_results.py --input rt_results.csv --db movies.db
 ```
-
+If an existing rt_results.csv file is present, the scraper will skip previously processed movies. To collect entirely new results, move or rename the existing output file before running the script. The same applies to Wikidata results.
 ### 4. Collect Wikidata Information
 
 Use Wikidata to fill in additional missing movie information:
@@ -162,7 +163,7 @@ Run:
 ```bash
 python merge_rt_movies.py
 ```
-
+This script generates movies_updated.csv, which contains the dataset after the final Rotten Tomatoes merge.
 ## Data Sources
 
 The dataset is constructed using information from:
