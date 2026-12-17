@@ -141,8 +141,13 @@ Download the following five files from the [IMDb Non-Commercial Datasets](https:
 * `name.basics.tsv.gz`
 
 Leave these files compressed as `.gz` files.
+If your browser automatically decompresses the downloaded `.gz` files into `.tsv` files, run the following command to recompress them:
 
-If your browser automatically decompresses the downloaded `.gz` files into `.tsv` files, recompress them using `gzip` before running the IMDb enrichment script.
+```bash
+gzip title.basics.tsv title.ratings.tsv title.crew.tsv title.principals.tsv name.basics.tsv
+```
+
+All five files must have the `.tsv.gz` extension before running the IMDb enrichment script.
 
 The IMDb datasets are several GB combined and are not committed to GitHub. They should be excluded from version control through `.gitignore`.
 
